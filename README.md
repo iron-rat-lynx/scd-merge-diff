@@ -1,0 +1,1 @@
+Computes slowly changing dimension type 2 deltas between staging and current dimension rows and emits unified diff style change markers for downstream checks.
